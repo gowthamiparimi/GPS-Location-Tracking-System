@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPS Location Tracking System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GPS Location Tracking System</h1>
+        <p>Location Tracking Simulation</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>GPS Tracking Dashboard</h2>
+            <p>Monitor simulated locations and track movement.</p>
+
+            <button onclick="startSimulation()">Start Simulation</button>
+            <button onclick="stopSimulation()">Stop Simulation</button>
+        </section>
+
+        <section class="location">
+            <h2>Device Information</h2>
+            <p>Device ID: D001</p>
+            <p id="latitude">Latitude: 17.3850</p>
+            <p id="longitude">Longitude: 78.4867</p>
+            <p id="status">Status: Stationary</p>
+            <p id="distance">Total Distance: 0 m</p>
+        </section>
+
+        <section class="map-section">
+            <h2>Location Map</h2>
+            <div id="map"></div>
+        </section>
+
+        <!-- NEW: Location History -->
+        <section class="history-section">
+            <h2>Location History</h2>
+
+            <table id="historyTable">
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Latitude</th>
+                        <th>Longitude</th>
+                    </tr>
+                </thead>
+
+                <tbody id="historyBody">
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
